@@ -1,4 +1,4 @@
-1. Download [iTerm2](https://github.com/sel-fish/iTerm2/releases/tag/v2.9.20160420)
+1. Download special version [iTerm2](https://github.com/sel-fish/iTerm2/releases/tag/v2.9.20160420)
 2. Set shortcut for 'open selected as url'
 
 - open 'Preference'(<kbd>⌘</kbd> + <kbd>,</kbd>)
